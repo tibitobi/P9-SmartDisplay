@@ -2,33 +2,33 @@
   "location": "Ptuj",
   "temperature": -1,
   "humidity": 98,
-  "wind": 2,
-  "weather_code": 56,
-  "description": "Ledeno pršenje",
+  "wind": 0,
+  "weather_code": 45,
+  "description": "Megla",
   "min": -2,
-  "max": 0,
+  "max": 1,
   "forecast": [
     {
       "date": "2026-12-06",
       "code": 45,
       "description": "Megla",
-      "min": -5,
+      "min": -4,
       "max": 1
     },
     {
       "date": "2026-12-07",
       "code": 45,
       "description": "Megla",
-      "min": -5,
-      "max": 1
+      "min": -4,
+      "max": 0
     },
     {
       "date": "2026-12-08",
       "code": 45,
       "description": "Megla",
-      "min": -5,
-      "max": 1
+      "min": -3,
+      "max": 0
     }
   ],
-  "updated": "2026-12-05T01:00"
+  "updated": "2026-12-05T08:45"
 }
