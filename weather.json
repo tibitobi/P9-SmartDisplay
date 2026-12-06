@@ -2,10 +2,10 @@
   "location": "Ptuj",
   "temperature": -2,
   "humidity": 91,
-  "wind": 5,
+  "wind": 4,
   "weather_code": 3,
   "description": "Oblačno",
-  "min": -2,
+  "min": -3,
   "max": 0,
   "forecast": [
     {
@@ -17,8 +17,8 @@
     },
     {
       "date": "2026-12-08",
-      "code": 3,
-      "description": "Oblačno",
+      "code": 45,
+      "description": "Megla",
       "min": -5,
       "max": 2
     },
@@ -30,5 +30,5 @@
       "max": 2
     }
   ],
-  "updated": "2026-12-06T00:00"
+  "updated": "2026-12-06T04:45"
 }
