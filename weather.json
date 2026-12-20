@@ -1,10 +1,10 @@
 {
   "location": "Ptuj",
-  "temperature": 15,
-  "humidity": 62,
-  "wind": 22,
-  "weather_code": 80,
-  "description": "Rahle plohe",
+  "temperature": 14,
+  "humidity": 64,
+  "wind": 21,
+  "weather_code": 3,
+  "description": "Oblačno",
   "min": 8,
   "max": 16,
   "forecast": [
@@ -20,15 +20,15 @@
       "code": 80,
       "description": "Rahle plohe",
       "min": 2,
-      "max": 10
+      "max": 9
     },
     {
       "date": "2026-12-23",
       "code": 45,
       "description": "Megla",
       "min": 2,
-      "max": 7
+      "max": 8
     }
   ],
-  "updated": "2026-12-20T15:00"
+  "updated": "2026-12-20T19:30"
 }
