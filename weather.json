@@ -1,10 +1,10 @@
 {
   "location": "Ptuj",
-  "temperature": 14,
-  "humidity": 64,
-  "wind": 21,
-  "weather_code": 3,
-  "description": "Oblačno",
+  "temperature": 12,
+  "humidity": 76,
+  "wind": 12,
+  "weather_code": 61,
+  "description": "Rahel dež",
   "min": 8,
   "max": 16,
   "forecast": [
@@ -30,5 +30,5 @@
       "max": 8
     }
   ],
-  "updated": "2026-12-20T19:30"
+  "updated": "2026-12-20T22:45"
 }
