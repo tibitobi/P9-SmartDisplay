@@ -1,12 +1,12 @@
 {
   "location": "Ptuj",
-  "temperature": 9,
-  "humidity": 76,
-  "wind": 20,
-  "weather_code": 80,
-  "description": "Rahle plohe",
+  "temperature": 7,
+  "humidity": 95,
+  "wind": 7,
+  "weather_code": 63,
+  "description": "Dež",
   "min": 0,
-  "max": 9,
+  "max": 8,
   "forecast": [
     {
       "date": "2027-01-03",
@@ -19,16 +19,16 @@
       "date": "2027-01-04",
       "code": 3,
       "description": "Oblačno",
-      "min": 1,
+      "min": 0,
       "max": 3
     },
     {
       "date": "2027-01-05",
-      "code": 71,
-      "description": "Rahel sneg",
-      "min": 1,
-      "max": 3
+      "code": 61,
+      "description": "Rahel dež",
+      "min": 2,
+      "max": 4
     }
   ],
-  "updated": "2027-01-02T04:30"
+  "updated": "2027-01-02T11:45"
 }
